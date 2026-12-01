@@ -12,5 +12,5 @@ websockets>=17.4
 
 # Utilities
 python-dateutil>=2.9.0.post0
-pydantic>=2.14.3
-pyyaml>=6.0.3
+pydantic>=2.14.4
+pyyaml>=6.0.4
