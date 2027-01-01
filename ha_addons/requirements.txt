@@ -2,7 +2,7 @@
 mcp[cli]>=1.30.0,<2
 
 # HTTP Server
-uvicorn>=0.54.0
+uvicorn>=0.58.0
 starlette>=0.52.1
 sse-starlette>=2.4.1
 
@@ -12,5 +12,5 @@ websockets>=17.4
 
 # Utilities
 python-dateutil>=2.9.0.post0
-pydantic>=2.14.3
-pyyaml>=6.0.3
+pydantic>=2.14.4
+pyyaml>=6.0.5
